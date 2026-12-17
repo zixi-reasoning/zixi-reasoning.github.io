@@ -52,6 +52,7 @@ export const BOOKS = [
     leanpub: 'https://leanpub.com/how-lit',
     leanpubLabel: 'Read on Leanpub',
     links: [
+      { label: 'Free Community Edition', url: 'https://leanpub.com/how-lit/signup' },
       { label: 'Companion site', url: 'https://zixi-reasoning.github.io/how-lit/' }
     ],
     price: '$9.99 minimum · $14.99 suggested',

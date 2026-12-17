@@ -39,7 +39,7 @@ layout: page
       <p class="lp-section-sub">English-language editions, in print and on Leanpub.</p>
     </div>
     <BookGrid />
-    <p class="lp-after-grid">Ebooks and author page on Leanpub: <a href="https://leanpub.com/u/zixi-li" target="_blank" rel="noopener">leanpub.com/u/zixi-li</a></p>
+    <p class="lp-after-grid">Ebooks and author page on Leanpub: <a href="https://leanpub.com/u/zixi-li" target="_blank" rel="noopener">leanpub.com/u/zixi-li</a> · <a href="https://leanpub.com/b/lit-press" target="_blank" rel="noopener">Founding Supporters bundle</a></p>
   </div>
 </section>
 

@@ -76,7 +76,7 @@ export const BOOKS = [
     coverAlt:
       'Pine Roar — a green copperplate engraving of pines on white paper, with the title in dark green serif type.',
     blurb:
-      'Three ordinary violinists in Germany — Friedrich (1825–1907), Rosa (1909–1989), and Martin (1935–2000) — live one after another in a house at the edge of a pine wood in Leipzig. They are not remembered by music history; they spend their lives practising, rehearsing, teaching, playing for dance halls, filling in forms, paying rent, writing letters, and keeping house. The house, Mendelssohn, the sound of the pines, a white coral and a pine cone link them together.',
+      'Three ordinary violinists in Germany — Sasha, Rosa, and Martin — live one after another in a house at the edge of a pine wood in Leipzig. They are not remembered by music history; they spend their lives practising, rehearsing, teaching, playing for dance halls, filling in forms, paying rent, writing letters, and keeping house. The house, Mendelssohn, the sound of the pines, a white coral and a pine cone link them together.',
     description: [
       'In the 2020s, Martin’s son gives up his mother’s flat and takes the violin case with him. Three years later he returns to the pine wood in Leipzig and hears the pines.',
       'Pine Roar is the English edition of a novel in nine chapters: three working musicians across the nineteenth and twentieth centuries, and the objects and rooms that outlast them.'

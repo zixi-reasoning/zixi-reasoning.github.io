@@ -730,3 +730,48 @@ body {
     margin-top: 10px;
   }
 }
+
+/* Literature matrix */
+.lp-matrix-wrap {
+  overflow-x: auto;
+  margin: 8px 0 24px;
+}
+
+.lp-matrix {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+  line-height: 1.55;
+}
+
+.lp-matrix th {
+  text-align: left;
+  font-family: Georgia, serif;
+  font-weight: normal;
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--lp-cobalt);
+  border-bottom: 1px solid var(--lp-rule, #d9e2ef);
+  padding: 10px 12px;
+}
+
+.lp-matrix td {
+  vertical-align: top;
+  border-bottom: 1px solid var(--lp-rule, #d9e2ef);
+  padding: 14px 12px;
+  color: var(--lp-ink, #1a1a1a);
+}
+
+.lp-matrix td span {
+  display: block;
+  margin-top: 4px;
+  color: var(--lp-muted, #5f6b7a);
+  font-size: 12.5px;
+}
+
+.lp-matrix a {
+  color: var(--lp-cobalt);
+  text-decoration: none;
+  border-bottom: 1px solid rgba(0, 71, 171, 0.25);
+}

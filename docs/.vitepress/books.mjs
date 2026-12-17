@@ -66,12 +66,68 @@ export const BOOKS = [
     ]
   },
   {
+    slug: 'filling-the-sea',
+    title: 'Filling the Sea',
+    subtitle: 'A novel',
+    author: 'Li, Tsz-kai',
+    category: 'Literary fiction',
+    format: 'Ebook · Leanpub',
+    cover: '/covers/filling-the-sea.jpg',
+    coverAlt:
+      'Filling the Sea — a deep-blue copperplate of river waves on white paper, with the title in deep blue serif type.',
+    blurb:
+      'Three generations of women fill the sea to make a home. The house is finally paid off because the mother died.',
+    description: [
+      'In the late 1970s a girl from central China takes a train to Shenzhen and goes to work in a factory, meaning to bring her family to the new city. A generation later her daughter buys a flat on a mortgage and works at a bank until the job kills her. The granddaughter, who moves through platform work and voice labour, uses the worker’s death benefit to keep the payments going.',
+      'Filling the Sea is a novel in ten chapters, each built around an object or a place: a bystander, the sea downstairs, a fish fillet bun, a green gauze curtain, a high counter, a monthly payment, a pillbox, a voice, the old coastline, the sea. Its families speak without names; names live only on forms, uniforms, bank cards and files.',
+      'This is the English edition of the Shenzhen version of Li Tsz-kai’s novel, translated from the Chinese.'
+    ],
+    leanpub: 'https://leanpub.com/filling-the-sea',
+    leanpubLabel: 'Read on Leanpub',
+    price: '$7.99 minimum · $12.99 suggested',
+    specs: [
+      ['Format', 'Ebook · PDF and EPUB · DRM-free'],
+      ['On Leanpub', 'Updated 18 December 2026 · 100% complete'],
+      ['Print edition', '288 pages · 130 × 184 mm'],
+      ['Language', 'English'],
+      ['Publisher', 'LIT PRESS · Chapel Hill, Orange County, North Carolina']
+    ]
+  },
+  {
+    slug: 'dismantling-clocks',
+    title: 'Dismantling Clocks and Laying Stones',
+    subtitle: 'Lives of the Citizens',
+    author: 'Li, Tsz-kai',
+    category: 'Literary fiction',
+    format: 'Ebook · Leanpub',
+    cover: '/covers/dismantling-clocks.jpg',
+    coverAlt:
+      'Dismantling Clocks and Laying Stones — an ochre-red copperplate of the Guangzhou riverfront on white paper, with the title in ochre-red serif type.',
+    blurb:
+      'A group of ordinary people in Guangzhou pass their work and their days from hand to hand; nobody wins the final championship and nobody is declared a failure.',
+    description: [
+      'At the beginning of the book someone takes a clock apart; at the end someone lays stones. Between those two acts, a group of ordinary people in Guangzhou pass their work and their days from hand to hand: a mathematics postdoc with a soldering iron and a homemade lamp board, a watch repairer from the countryside who writes poems in secret, a children’s librarian, a newspaper editor turned independent book planner, a choir conductor, a schoolboy, and a graduate student who reads minerals and returns to the city to study.',
+      'Dismantling Clocks and Laying Stones is a novel in eight chapters with a preface and an afterword. It follows a relay of ordinary labour — teaching, studying, repairing, printing, singing, making books, keeping house — in classrooms, libraries, publishing offices, watch stalls, a choir and a weather station.',
+      'This is the English edition of Li Tsz-kai’s novel, translated from the Chinese.'
+    ],
+    leanpub: 'https://leanpub.com/dismantling-clocks',
+    leanpubLabel: 'Read on Leanpub',
+    price: '$7.99 minimum · $12.99 suggested',
+    specs: [
+      ['Format', 'Ebook · PDF and EPUB · DRM-free'],
+      ['On Leanpub', 'Updated 18 December 2026 · 100% complete'],
+      ['Print edition', '316 pages · 130 × 184 mm'],
+      ['Language', 'English'],
+      ['Publisher', 'LIT PRESS · Chapel Hill, Orange County, North Carolina']
+    ]
+  },
+  {
     slug: 'pine-roar',
     title: 'Pine Roar',
     subtitle: 'The Story of Three Violinists',
     author: 'Li, Tsz-kai',
     category: 'Literary fiction',
-    format: 'Paperback · 2026',
+    format: 'Ebook · Leanpub',
     cover: '/covers/pine-roar.jpg',
     coverAlt:
       'Pine Roar — a green copperplate engraving of pines on white paper, with the title in dark green serif type.',
@@ -81,9 +137,12 @@ export const BOOKS = [
       'In the 2020s, Martin’s son gives up his mother’s flat and takes the violin case with him. Three years later he returns to the pine wood in Leipzig and hears the pines.',
       'Pine Roar is the English edition of a novel in nine chapters: three working musicians across the nineteenth and twentieth centuries, and the objects and rooms that outlast them.'
     ],
-    price: '',
+    leanpub: 'https://leanpub.com/pine-roar',
+    leanpubLabel: 'Read on Leanpub',
+    price: '$7.99 minimum · $12.99 suggested',
     specs: [
-      ['Format', 'Paperback · 260 pages'],
+      ['Format', 'Ebook · PDF and EPUB · DRM-free · Paperback 260 pages'],
+      ['On Leanpub', 'Updated 18 December 2026 · 100% complete'],
       ['Trim', '130 × 184 mm'],
       ['Language', 'English'],
       ['Published', '2026'],

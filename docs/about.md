@@ -24,7 +24,8 @@ title: About
 
 <ul>
 <li><a href="/books">Books</a> — the current English-language list.</li>
-<li><a href="https://leanpub.com/u/zixi-li" target="_blank" rel="noopener">Leanpub</a> — ebooks by Li, Tsz-kai, including <em>To Tsvetaeva</em> and <em>Typing Ball</em>.</li>
+<li><a href="https://leanpub.com/u/zixi-li" target="_blank" rel="noopener">Leanpub</a> — ebooks by Li, Tsz-kai, including <em>To Tsvetaeva</em>, <em>Typing Ball</em>, <em>Filling the Sea</em>, <em>Dismantling Clocks and Laying Stones</em> and <em>Pine Roar</em>.</li>
+<li><a href="https://leanpub.com/b/lit-press-literature" target="_blank" rel="noopener">Literature bundle</a> — four works of literary fiction together at a discount.</li>
 </ul>
 
 <h2>Colophon</h2>

@@ -25,6 +25,7 @@ export default defineConfig({
     siteTitle: 'LIT PRESS',
     nav: [
       { text: 'Books', link: '/books/', activeMatch: '^/books' },
+      { text: 'Literature', link: '/literature', activeMatch: '^/literature' },
       { text: 'About', link: '/about', activeMatch: '^/about' },
       { text: 'Leanpub', link: 'https://leanpub.com/u/zixi-li' }
     ],

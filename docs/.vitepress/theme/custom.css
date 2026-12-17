@@ -1,0 +1,732 @@
+/* ==========================================================================
+   LIT PRESS — Study 02 · cobalt Dürer
+   White paper, one cobalt ink (#0047AB), Georgia, a 10 mm dot grid (#7E96B8).
+   ========================================================================== */
+
+:root {
+  --lp-cobalt: #0047ab;
+  --lp-cobalt-deep: #00398a;
+  --lp-ink: #161616;
+  --lp-muted: #5b6170;
+  --lp-faint: #8a93a3;
+  --lp-dot: #7e96b8;
+  --lp-line: rgba(0, 71, 171, 0.2);
+  --lp-line-soft: rgba(0, 71, 171, 0.1);
+  --lp-paper: #ffffff;
+
+  /* VitePress tokens */
+  --vp-c-brand-1: var(--lp-cobalt);
+  --vp-c-brand-2: var(--lp-cobalt-deep);
+  --vp-c-brand-3: var(--lp-cobalt);
+  --vp-c-brand-soft: rgba(0, 71, 171, 0.08);
+  --vp-c-bg: #ffffff;
+  --vp-c-bg-alt: #ffffff;
+  --vp-c-bg-elv: #ffffff;
+  --vp-c-bg-soft: #ffffff;
+  --vp-c-text-1: var(--lp-ink);
+  --vp-c-text-2: var(--lp-muted);
+  --vp-c-text-3: var(--lp-faint);
+  --vp-c-divider: var(--lp-line);
+  --vp-c-gutter: var(--lp-line);
+  --vp-nav-bg-color: #ffffff;
+  --vp-nav-height: 72px;
+  --vp-font-family-base: Georgia, 'Times New Roman', 'Songti SC', 'Noto Serif SC', serif;
+  --vp-font-family-mono: 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  color: var(--lp-ink);
+  background: var(--lp-paper);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: rgba(0, 71, 171, 0.14);
+}
+
+/* --------------------------------------------------------------------------
+   Nav bar
+   -------------------------------------------------------------------------- */
+
+.VPNavBar .container {
+  max-width: 1120px;
+  padding: 0 24px;
+}
+
+.VPNavBarTitle .title {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 15px;
+  font-weight: 400;
+  letter-spacing: 0.26em;
+  color: var(--lp-cobalt);
+  padding-left: 0.26em;
+}
+
+.VPNavBarMenu {
+  gap: 4px;
+}
+
+.VPNavBarMenuLink {
+  font-family: var(--vp-font-family-base);
+  font-size: 14px;
+  font-weight: 400;
+  letter-spacing: 0.04em;
+  color: var(--lp-ink) !important;
+}
+
+.VPNavBarMenuLink:hover,
+.VPNavBarMenuLink.active {
+  color: var(--lp-cobalt) !important;
+}
+
+.VPNavBar .divider-line {
+  background-color: var(--lp-line);
+}
+
+/* --------------------------------------------------------------------------
+   Shared layout
+   -------------------------------------------------------------------------- */
+
+.lp-wrap {
+  width: 100%;
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.lp-eyebrow {
+  margin: 0;
+  font-size: 11px;
+  line-height: 1.5;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--lp-cobalt);
+}
+
+.lp-btn {
+  display: inline-block;
+  padding: 11px 20px;
+  border: 1px solid var(--lp-cobalt);
+  background: var(--lp-cobalt);
+  color: #ffffff;
+  font-family: var(--vp-font-family-base);
+  font-size: 14px;
+  line-height: 1.4;
+  letter-spacing: 0.04em;
+  text-decoration: none;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.lp-btn:hover {
+  background: #ffffff;
+  color: var(--lp-cobalt);
+}
+
+.lp-btn-ghost {
+  background: #ffffff;
+  color: var(--lp-cobalt);
+}
+
+.lp-btn-ghost:hover {
+  background: var(--lp-cobalt);
+  color: #ffffff;
+}
+
+.lp-btn-sm {
+  padding: 7px 12px;
+  font-size: 13px;
+}
+
+.lp-more {
+  font-size: 13px;
+  letter-spacing: 0.04em;
+  color: var(--lp-cobalt);
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+}
+
+.lp-more:hover {
+  border-bottom-color: var(--lp-cobalt);
+}
+
+/* dotted paper field, after the book covers: 10 mm pitch, #7E96B8 */
+.lp-dotted {
+  background-color: #ffffff;
+  background-image: radial-gradient(circle, var(--lp-dot) 1.3px, transparent 1.55px);
+  background-size: 10mm 10mm;
+  background-position: 5mm 5mm;
+}
+
+/* --------------------------------------------------------------------------
+   Home — hero
+   -------------------------------------------------------------------------- */
+
+.lp-home {
+  background: #ffffff;
+}
+
+.lp-hero {
+  border-bottom: 1px solid var(--lp-line);
+}
+
+.lp-hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+  gap: clamp(32px, 5vw, 72px);
+  align-items: center;
+  padding-top: clamp(40px, 6vw, 72px);
+  padding-bottom: clamp(44px, 7vw, 88px);
+}
+
+.lp-hero-copy {
+  background: #ffffff;
+  padding: clamp(4px, 1vw, 12px) 0;
+}
+
+.lp-wordmark {
+  margin: 18px 0 0;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: clamp(44px, 6.2vw, 78px);
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: 0.1em;
+  white-space: nowrap;
+  color: var(--lp-cobalt);
+}
+
+.lp-hero-lede {
+  margin: 28px 0 0;
+  max-width: 30em;
+  font-size: clamp(21px, 2.2vw, 27px);
+  line-height: 1.42;
+  color: var(--lp-ink);
+}
+
+.lp-hero-note {
+  margin: 14px 0 0;
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--lp-muted);
+}
+
+.lp-hero-actions {
+  margin: 30px 0 0;
+}
+
+.lp-hero-plate {
+  margin: 0;
+  padding: 14px;
+  background: #ffffff;
+  border: 1px solid var(--lp-line);
+}
+
+.lp-hero-plate img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.lp-hero-plate figcaption {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding-top: 10px;
+  font-size: 10.5px;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--lp-cobalt);
+}
+
+/* --------------------------------------------------------------------------
+   Home — statement
+   -------------------------------------------------------------------------- */
+
+.lp-statement {
+  padding: clamp(56px, 8vw, 104px) 0;
+  border-bottom: 1px solid var(--lp-line);
+}
+
+.lp-statement-grid {
+  display: grid;
+  grid-template-columns: 180px minmax(0, 1fr);
+  gap: clamp(24px, 4vw, 56px);
+}
+
+.lp-statement-body {
+  max-width: 720px;
+}
+
+.lp-lead {
+  margin: 0 0 26px;
+  font-size: clamp(25px, 3vw, 38px);
+  line-height: 1.28;
+  color: var(--lp-cobalt);
+}
+
+.lp-statement-body p:not(.lp-lead) {
+  margin: 0 0 18px;
+  font-size: 18px;
+  line-height: 1.7;
+  color: var(--lp-ink);
+}
+
+/* --------------------------------------------------------------------------
+   Home — books
+   -------------------------------------------------------------------------- */
+
+.lp-books {
+  padding: clamp(56px, 8vw, 104px) 0;
+  border-bottom: 1px solid var(--lp-line);
+}
+
+.lp-section-head {
+  background: #ffffff;
+  max-width: 720px;
+}
+
+.lp-h2 {
+  margin: 12px 0 0;
+  font-size: clamp(36px, 4.6vw, 56px);
+  font-weight: 400;
+  line-height: 1.1;
+  color: var(--lp-cobalt);
+}
+
+.lp-section-sub {
+  margin: 14px 0 0;
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--lp-muted);
+}
+
+.lp-after-grid {
+  margin: 28px 0 0;
+  font-size: 14px;
+  color: var(--lp-muted);
+}
+
+.lp-after-grid a {
+  color: var(--lp-cobalt);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* --------------------------------------------------------------------------
+   Book cards
+   -------------------------------------------------------------------------- */
+
+.lp-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(20px, 3vw, 40px);
+  margin-top: 36px;
+}
+
+.lp-card {
+  display: flex;
+  flex-direction: column;
+  background: #ffffff;
+  border: 1px solid var(--lp-line);
+  padding: 16px 16px 20px;
+}
+
+.lp-card-cover {
+  display: block;
+  border: 1px solid var(--lp-line-soft);
+  background: #ffffff;
+}
+
+.lp-card-cover img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.lp-card-body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 18px 4px 0;
+}
+
+.lp-card-cat {
+  margin: 0;
+  font-size: 10.5px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--lp-cobalt);
+}
+
+.lp-card-title {
+  margin: 8px 0 0;
+  font-size: 26px;
+  font-weight: 400;
+  line-height: 1.15;
+  letter-spacing: 0.01em;
+}
+
+.lp-card-title a {
+  color: var(--lp-cobalt);
+  text-decoration: none;
+}
+
+.lp-card-title a:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.lp-card-sub {
+  margin: 7px 0 0;
+  font-size: 15px;
+  line-height: 1.45;
+  font-style: italic;
+  color: var(--lp-muted);
+}
+
+.lp-card-author {
+  margin: 12px 0 0;
+  font-size: 14px;
+  color: var(--lp-ink);
+}
+
+.lp-card-format {
+  margin: 3px 0 0;
+  font-size: 13px;
+  color: var(--lp-muted);
+}
+
+.lp-card-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px;
+  margin-top: auto;
+  padding-top: 20px;
+}
+
+/* --------------------------------------------------------------------------
+   Page (books index, about, book pages)
+   -------------------------------------------------------------------------- */
+
+.lp-page {
+  padding: clamp(32px, 5vw, 56px) 0 clamp(64px, 9vw, 112px);
+  background: #ffffff;
+}
+
+.lp-page-title {
+  margin: 14px 0 0;
+  font-size: clamp(42px, 6vw, 76px);
+  font-weight: 400;
+  line-height: 1.05;
+  letter-spacing: 0.02em;
+  color: var(--lp-cobalt);
+}
+
+.lp-page-lede {
+  margin: 20px 0 0;
+  max-width: 42em;
+  font-size: 19px;
+  line-height: 1.65;
+  color: var(--lp-ink);
+}
+
+.lp-books-page .lp-grid {
+  margin-top: 44px;
+}
+
+/* --------------------------------------------------------------------------
+   Book page
+   -------------------------------------------------------------------------- */
+
+.lp-back {
+  display: inline-block;
+  font-size: 13px;
+  letter-spacing: 0.05em;
+  color: var(--lp-cobalt);
+  text-decoration: none;
+}
+
+.lp-back:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.lp-book-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 340px) minmax(0, 1fr);
+  gap: clamp(32px, 5vw, 72px);
+  align-items: start;
+  margin-top: 24px;
+}
+
+.lp-book-cover {
+  margin: 0;
+  padding: 12px;
+  border: 1px solid var(--lp-line);
+  background: #ffffff;
+}
+
+.lp-book-cover img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.lp-book-title {
+  margin: 12px 0 0;
+  font-size: clamp(40px, 5.2vw, 66px);
+  font-weight: 400;
+  line-height: 1.05;
+  letter-spacing: 0.01em;
+  color: var(--lp-cobalt);
+}
+
+.lp-book-sub {
+  margin: 10px 0 0;
+  font-size: clamp(19px, 2vw, 24px);
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--lp-ink);
+}
+
+.lp-book-byline {
+  margin: 18px 0 0;
+  font-size: 15px;
+  letter-spacing: 0.04em;
+  color: var(--lp-muted);
+}
+
+.lp-book-blurb {
+  margin: 24px 0 0;
+  max-width: 40em;
+  font-size: 18px;
+  line-height: 1.7;
+  color: var(--lp-ink);
+}
+
+.lp-book-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 28px 0 0;
+}
+
+.lp-book-price {
+  margin: 12px 0 0;
+  font-size: 14px;
+  color: var(--lp-muted);
+}
+
+.lp-book-note {
+  margin: 4px 0 0;
+  font-size: 14px;
+  color: var(--lp-muted);
+}
+
+.lp-specs {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  gap: 9px 22px;
+  margin: 30px 0 0;
+  padding-top: 22px;
+  border-top: 1px solid var(--lp-line);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.lp-specs dt {
+  padding-top: 2px;
+  font-size: 10.5px;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--lp-cobalt);
+}
+
+.lp-specs dd {
+  margin: 0;
+  color: var(--lp-ink);
+}
+
+.lp-book-desc {
+  max-width: 720px;
+  margin-top: clamp(36px, 5vw, 56px);
+  padding-top: clamp(24px, 3vw, 32px);
+  border-top: 1px solid var(--lp-line);
+}
+
+.lp-book-desc p {
+  margin: 0 0 18px;
+  font-size: 18px;
+  line-height: 1.75;
+  color: var(--lp-ink);
+}
+
+/* --------------------------------------------------------------------------
+   About
+   -------------------------------------------------------------------------- */
+
+.lp-about-grid {
+  display: grid;
+  grid-template-columns: 180px minmax(0, 1fr);
+  gap: clamp(24px, 4vw, 56px);
+  margin-top: clamp(36px, 5vw, 56px);
+}
+
+.lp-about-body {
+  max-width: 720px;
+}
+
+.lp-about-body p {
+  margin: 0 0 18px;
+  font-size: 18px;
+  line-height: 1.75;
+  color: var(--lp-ink);
+}
+
+.lp-about-body h2 {
+  margin: 44px 0 14px;
+  font-size: 26px;
+  font-weight: 400;
+  line-height: 1.25;
+  color: var(--lp-cobalt);
+}
+
+.lp-about-body ul {
+  margin: 0 0 18px;
+  padding-left: 1.2em;
+  font-size: 18px;
+  line-height: 1.75;
+}
+
+.lp-about-body li {
+  margin-bottom: 6px;
+}
+
+.lp-about-body a {
+  color: var(--lp-cobalt);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.lp-colophon {
+  margin-top: 48px;
+  padding-top: 24px;
+  border-top: 1px solid var(--lp-line);
+  font-size: 14px;
+  line-height: 1.7;
+  color: var(--lp-muted);
+}
+
+.lp-colophon p {
+  margin: 0 0 10px;
+  font-size: 14px;
+  color: var(--lp-muted);
+}
+
+/* --------------------------------------------------------------------------
+   Footer
+   -------------------------------------------------------------------------- */
+
+.lp-footer {
+  padding: 48px 24px 56px;
+  border-top: 1px solid var(--lp-line);
+  background: #ffffff;
+  text-align: center;
+}
+
+.lp-footer-star {
+  display: block;
+  width: 20px;
+  height: 20px;
+  margin: 0 auto 12px;
+}
+
+.lp-footer-name {
+  margin: 0 0 6px;
+  font-size: 12px;
+  letter-spacing: 0.3em;
+  text-indent: 0.3em;
+  color: var(--lp-cobalt);
+}
+
+.lp-footer-address {
+  margin: 0 0 14px;
+  font-size: 13px;
+  color: var(--lp-muted);
+}
+
+.lp-footer-copy {
+  max-width: 640px;
+  margin: 0 auto;
+  font-size: 11px;
+  line-height: 1.65;
+  color: var(--lp-faint);
+}
+
+/* --------------------------------------------------------------------------
+   Responsive
+   -------------------------------------------------------------------------- */
+
+@media (max-width: 960px) {
+  .lp-hero-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .lp-hero-plate {
+    max-width: 520px;
+  }
+
+  .lp-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .lp-book-hero {
+    grid-template-columns: minmax(0, 280px) minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 720px) {
+  .lp-statement-grid,
+  .lp-about-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+  }
+
+  .lp-grid {
+    grid-template-columns: minmax(0, 1fr);
+    max-width: 480px;
+  }
+
+  .lp-book-hero {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .lp-book-cover {
+    max-width: 320px;
+  }
+
+  .lp-hero-plate figcaption {
+    font-size: 9.5px;
+    letter-spacing: 0.1em;
+  }
+}
+
+@media (max-width: 480px) {
+  .lp-wordmark {
+    letter-spacing: 0.07em;
+  }
+
+  .lp-specs {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2px;
+  }
+
+  .lp-specs dt {
+    margin-top: 10px;
+  }
+}
